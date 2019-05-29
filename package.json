@@ -4,13 +4,13 @@
   "license": "MIT",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build --prod",
+    "start": "node init && ng serve",
+    "build": "node init && ng build --prod",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "build-server": "tsc -p ./server/tsconfig.server.json",
-    "build-cmr-prod": "ng build --prod && tsc -p ./server/tsconfig.server.json"
+    "build-server": "node init && tsc -p ./server/tsconfig.server.json",
+    "build-cmr-prod": "node init && ng build --prod && tsc -p ./server/tsconfig.server.json"
   },
   "private": true,
   "dependencies": {

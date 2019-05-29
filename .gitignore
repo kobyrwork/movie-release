@@ -13,7 +13,6 @@
 /node_modules
 /public/node_modules
 /server/node_modules
-.vscode
 
 # IDEs and editors
 /.idea
@@ -25,7 +24,6 @@
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -51,3 +49,4 @@ Thumbs.db
 /src/environments/environment.prod.ts
 
 dist/
+config.bat
